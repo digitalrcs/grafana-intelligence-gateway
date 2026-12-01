@@ -1,7 +1,8 @@
 # Deterministic reviewer image: no development helpers or blanket unsigned mode.
 ARG grafana_version=latest
-ARG grafana_image=grafana-enterprise
-FROM grafana/${grafana_image}:${grafana_version}
+ARG grafana_image=grafana
+ARG grafana_repository
+FROM ${grafana_repository:-grafana/${grafana_image}}:${grafana_version}
 
 ARG anonymous_auth_enabled=true
 ENV GF_AUTH_ANONYMOUS_ORG_ROLE=Admin
