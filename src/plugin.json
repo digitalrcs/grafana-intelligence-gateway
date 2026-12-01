@@ -4,16 +4,7 @@
   "name": "Grafana Intelligence Gateway",
   "id": "digitalrcs-intelligencegateway-panel",
   "info": {
-    "keywords": [
-      "ai",
-      "llm",
-      "openai",
-      "lmstudio",
-      "intelligence",
-      "assessment",
-      "vision",
-      "panel"
-    ],
+    "keywords": ["ai", "llm", "openai", "lmstudio", "intelligence", "assessment", "vision", "panel"],
     "description": "Analyze panel query results or uploaded PNG/JPEG images through the DigitalRCS secure AI data source.",
     "author": {
       "name": "DigitalRCS",
@@ -59,5 +50,6 @@
         "name": "Intelligence Gateway Secure AI"
       }
     ]
-  }
+  },
+  "docsPath": "catalog-docs"
 }

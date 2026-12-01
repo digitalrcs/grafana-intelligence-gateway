@@ -52,3 +52,7 @@ Assessments and conversations are temporary panel state, not saved with the dash
 Developed by [DigitalRCS](https://digitalrcs.com).
 
 [Download public 1.2.1](https://github.com/digitalrcs/grafana-intelligence-gateway/releases/tag/v1.2.1) · [Verified release and catalog status](https://github.com/digitalrcs/grafana-intelligence-gateway/wiki/Grafana-Compatibility-and-Certification)
+
+## Versioned documentation
+
+Read the [plugin documentation](catalog-docs/index.md). To preview or maintain it, follow the [documentation maintenance guide](catalog-docs/README.md).
