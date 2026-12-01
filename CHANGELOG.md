@@ -2,6 +2,7 @@
 
 ## 1.2.2 - 2026-12-01
 
+- Patch websocket-driver and websocket-extensions development dependencies for newly indexed security advisories.
 - Bundle versioned multi-page catalog documentation with source and distribution validation.
 
 ## 1.2.1 - 2026-11-05
