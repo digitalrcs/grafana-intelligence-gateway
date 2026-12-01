@@ -1,13 +1,13 @@
-# Public edition — 1.2.1
+# Public edition — 1.2.2
 
-This is the public 1.2.1 release. The private edition is maintained in a separate local workspace and is never used as this repository's publication source.
+This is the public 1.2.2 release. The private edition is maintained in a separate local workspace and is never used as this repository's publication source.
 
 - Standard query-data analysis, provider selection, prompts, skills and limits remain.
 - PNG/JPEG file upload, preview, removal and explicit image analysis remain.
 - Dashboard and selected-panel capture and the html-to-image dependency are removed from source, not hidden by settings.
 - Use Queries → Dashboard → Source panel to share an existing panel's results in the same dashboard. Do not duplicate its query to analyze already-loaded results. Grafana still controls initial loads and scheduled refreshes.
 - Upload processing uses a detached canvas for resizing; it does not inspect dashboard DOM or invoke a rendering server.
-- Both editions preserve the existing plugin ID for dashboard compatibility; install only one edition in a Grafana instance. Restart Grafana after replacement. No automatic dashboard migration is needed.
+- The public edition preserves `digitalrcs-intelligencegateway-panel` for dashboard compatibility. Grafana requires the private edition to use a distinct plugin ID and its own private submission. Existing same-ID private builds require migration before separate installation. Restart Grafana after replacement.
 - File means PNG/JPEG here; PDF, CSV and office-document uploads are not implemented.
 
 ## Development and release
