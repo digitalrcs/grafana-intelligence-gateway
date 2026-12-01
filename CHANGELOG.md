@@ -1,5 +1,9 @@
 # Changelog
 
+## 1.2.2 - 2026-12-01
+
+- Bundle versioned multi-page catalog documentation with source and distribution validation.
+
 ## 1.2.1 - 2026-11-05
 
 - Use Grafana locationService and the base-URL helper for navigation identity and exported dashboard links, resolving the full Plugin Validator's direct window.location warning.
