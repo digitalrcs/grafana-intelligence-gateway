@@ -2,7 +2,7 @@
   "name": "digitalrcs-intelligencegateway-panel",
   "version": "1.2.1",
   "scripts": {
-    "build": "node scripts/check-edition.mjs && webpack -c ./webpack.config.ts --env production --no-cache",
+    "build": "node scripts/check-edition.mjs && webpack -c ./webpack.config.ts --env production --no-cache && npm run docs:build && npm run docs:validate:dist",
     "dev": "webpack -w -c ./webpack.config.ts --env development",
     "test": "jest --watch --onlyChanged",
     "test:ci": "jest --passWithNoTests --maxWorkers 4",
@@ -15,7 +15,11 @@
     "sign": "node scripts/check-edition.mjs && sign-plugin",
     "check:edition": "node scripts/check-edition.mjs",
     "prebuild": "npm run check:edition",
-    "presign": "npm run check:edition"
+    "presign": "npm run check:edition",
+    "docs:serve": "plugin-docs-cli serve --port 3101 --reload",
+    "docs:validate": "plugin-docs-cli validate",
+    "docs:build": "plugin-docs-cli build",
+    "docs:validate:dist": "plugin-docs-cli validate --dist"
   },
   "author": "DigitalRCS",
   "homepage": "https://www.digitalrcs.com",
@@ -74,7 +78,8 @@
     "webpack-cli": "^6.0.0",
     "webpack-livereload-plugin": "^3.0.2",
     "webpack-subresource-integrity": "^5.1.0",
-    "webpack-virtual-modules": "^0.6.2"
+    "webpack-virtual-modules": "^0.6.2",
+    "@grafana/plugin-docs-cli": "^1.1.0"
   },
   "engines": {
     "node": ">=22"

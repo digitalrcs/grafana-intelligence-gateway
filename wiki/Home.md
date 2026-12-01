@@ -42,3 +42,9 @@ Connect your own local/hosted backend or Copilot Studio agent. Follow [Panel set
 - [Roadmap](Roadmap)
 
 [Download public 1.2.1](https://github.com/digitalrcs/grafana-intelligence-gateway/releases/tag/v1.2.1) · [Verified release and catalog status](https://github.com/digitalrcs/grafana-intelligence-gateway/wiki/Grafana-Compatibility-and-Certification)
+
+## Versioned documentation
+
+The [multi-page user guide](https://github.com/digitalrcs/grafana-intelligence-gateway/tree/docs/multi-page-documentation/catalog-docs) covers setup, supported workflows, options, and troubleshooting. These development-branch pages will ship with the next release that includes the documentation integration.
+
+The Grafana catalog Documentation tab requires a new plugin release containing these pages and Grafana approval; a GitHub documentation update alone does not update the catalog.
